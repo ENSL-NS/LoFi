@@ -77,3 +77,4 @@ If you spot something, open an issue, good entry points for first-time contribut
 - Code quality and refactoring
 - Test coverage
 - New feature set implementations
+- Fix version dependencies
