@@ -10,7 +10,7 @@ Unlike general traffic classification, which assigns applications to flows witho
 Traditional classification techniques based on pattern-matching (port numbers, IP addresses, or TLS SNI) offer low latency but face significant accuracy challenges as traffic becomes increasingly encrypted.
 While Machine Learning (ML) models achieve high classification accuracy on encrypted traffic, their computational overhead limits their applicability as inline filters.
 
-You can find more details in our NetSoft'26 research paper : Low-Cost Early Application Filter Based on Cached ML Decisions (DOI: soon be published)
+You can find more details in our NetSoft'26 research paper : Low-Cost Early Application Filter Based on Cached ML Decisions (DOI: https://doi.org/10.1109/NetSoft70012.2026.11603512)
 
 ### Build and run
 
